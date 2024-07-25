@@ -1,3 +1,6 @@
+
+
+
 # SQL injection
 
 ![image](https://github.com/aakashraajkumar/Websecurity/assets/73184652/31a4ff52-9748-4987-a34b-f3af7f0cdf2d)
